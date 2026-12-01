@@ -266,7 +266,25 @@ echo "Самое длинное слово: " . $maxLen;
 
 <?php
 
+$counter8 = 1;
+$max8 = 1;
+$str8 = "Hey, whaaaat a faaantastic daaaaay to staart something new and aamazing!";
+$len8 = strlen($str8);
 
+for ($i=0; $i < ($len8 - 1); $i++) { 
+    $ind8_1 = $str8[$i];
+    $ind8_2 = $str8[$i+1];
+    if (($ind8_1 === $ind8_2) && ($ind8_1 === "a")) {
+        $counter8 += 1;
+        if ($counter8 > $max8) {
+            $max8 = $counter8;
+        }
+    } else {
+        $counter8 = 1;
+    }   
+}
+
+echo 'Максимум в строке было ' . $max8 . ' "a" подряд';
 
 ?>
 
