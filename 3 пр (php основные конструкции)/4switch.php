@@ -25,10 +25,10 @@
 <h3><br>Ответ: <br></h3>
 
 <form method="POST">
-    <label for="digit">Введите цифру (0-9):</label>
-    <input type="number" id="digit" name="digit" min="0" max="9" required>
-    <button type="submit" name="submit_task1">enter</button>
+   <label> текст <input type="number" name="имяполя" required> </label>
+    <button type="submit">Отправить</button>
 </form>
+
 
 <?php
 
