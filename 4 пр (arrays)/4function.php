@@ -27,6 +27,7 @@ function getCircleLength($radius)
 
 if (isset($_POST["radius"])) {
     $radius = (float)$_POST["radius"];
+    
     echo "Длина окружности: " . getCircleLength($radius);
 }
 
@@ -79,7 +80,7 @@ if (isset($_POST["a"], $_POST["b"], $_POST["c"])) {
 
 <?php
 
-function MaxDivisor($num) {
+function maxDivisor($num) {
  if ($num <= 1) {
         return 0; 
     }
@@ -92,7 +93,7 @@ function MaxDivisor($num) {
 
 if (isset($_POST['number'])) {
     $number = (int)$_POST['number'];
-    echo "Наибольший делитель: " . MaxDivisor($number);
+    echo "Наибольший делитель: " . maxDivisor($number);
     }
 ?>
 

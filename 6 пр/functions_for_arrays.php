@@ -31,8 +31,6 @@ foreach ($array1 as $key => $value) {
     echo "$value, ";
 }
 
-
-
 ?>
 
 <h2><br>Задание 2.</h2>

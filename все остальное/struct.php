@@ -7,7 +7,7 @@
             <style>
         html {
             filter: invert(1);
-            background-color: #ffffff;
+            background-color: #f1f1f1;
         }
     </style>
 </head>
