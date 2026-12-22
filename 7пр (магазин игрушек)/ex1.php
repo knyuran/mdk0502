@@ -15,8 +15,8 @@
 
 <h1>МАГАЗИН ИГРУШЕК</h1>
 
-<!-- <h2><br>Задание 1.</h2> -->
-
+<h2><br>Задание 1.</h2>
+<p>Выполнено, массив создан.</p>
 <?php
 // Construction Set Construction Set Construction Set Construction Set Construction Set Construction Set 
 $products = [
@@ -118,7 +118,7 @@ $products = [
 
 ?>
 
-<!-- <h2><br>Задание 2.</h2> -->
+<h2><br>Задание 2.</h2>
 
 
 <?php
@@ -129,20 +129,73 @@ foreach ($products as $product) {
 
 ?>
 
-<!-- <h2><br>Задание 3.</h2> -->
+<h2><br>Задание 3.</h2>
 
 
 <?php
 
 echo "<table border='1' style='border-collapse: collapse;'>";
 echo "<tr>";
-echo "<td style='padding: 5px 10px;'>";
-echo "";
-echo "</td>";
+echo "<td style='padding: 5px 10px;'> Наименование </td>";
+echo "<td style='padding: 5px 10px;'> Категория </td>";
+echo "<td style='padding: 5px 10px;'> Бренд </td>";
+echo "<td style='padding: 5px 10px;'> Цена </td>";
+
+foreach ($products as $product) {
+    echo "<tr>";
+    echo "<td style='padding: 5px 10px;'> {$product['name']} </td>";
+    echo "<td style='padding: 5px 10px;'> {$product['category']} </td>";
+    echo "<td style='padding: 5px 10px;'> {$product['brand']} </td>";
+    echo "<td style='padding: 5px 10px;'> {$product['price']} руб. </td>";
+    echo "</tr>";
+}
+echo "</table>"
+
 
 ?>
 
-<!-- <h2><br>Задание 4.</h2> -->
+<h2><br>Задание 4.</h2>
+
+<form method="GET">
+<label for="selected_category"> Выберите нужную категорию товара </label>
+    <select name="selected_category" id="selected_category">
+        <option value="Construction Sets"> Конструкторы </option>
+        <option value="Plush Toys"> Мягкие игрушки </option>
+        <option value="Board Games"> Настольные игры </option>
+        <option value="RC Toys"> Игрушки на радиоуправлении </option>
+    </select>
+<button type="submit">Отправить</button>
+</form>
+
+<?php
+if (isset($_GET['selected_category'])) {
+
+        $selected_category = $_GET['selected_category'];
+            foreach ($products as $product) {
+                if ($product['category'] === $selected_category) {
+        echo "<p>{$product['name']} - {$product['category']} - {$product['brand']} - {$product['price']} руб.</p>";
+        }
+    }
+}
+
+
+?>
+
+<h2><br>Задание 5.</h2>
+
+<form method="GET">
+    <label for="search_query"> Найти товар по названию:</label>
+    <input type="text" name="search_query" id="search_query" placeholder="Например, Teddy Bear">
+    <button type="submit"> Найти </button>
+</form>
+
+<?php
+
+
+
+?>
+
+<h2><br>Задание 6.</h2>
 
 
 <?php
@@ -151,17 +204,7 @@ echo "</td>";
 
 ?>
 
-<!-- <h2><br>Задание 5.</h2> -->
-
-
-<?php
-
-
-
-?>
-
-<!-- <h2><br>Задание 6.</h2> -->
-
+<h2><br>Задание 7.</h2>
 
 <?php
 
@@ -169,15 +212,7 @@ echo "</td>";
 
 ?>
 
-<!-- <h2><br>Задание 7.</h2> -->
-
-<?php
-
-
-
-?>
-
-<!-- <h2><br>Задание 8.</h2> -->
+<h2><br>Задание 8.</h2>
 
 <?php
 
